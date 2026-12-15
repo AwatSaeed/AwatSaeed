@@ -51,7 +51,6 @@ Tech stack
 
 </div>
 
----
 
 
 <details>
@@ -67,8 +66,6 @@ scientific, industrial and commercial applications. However, developing accurate
 My research addresses this challenge by investigating data-efficient learning approaches that make better use of limited labelled data alongside larger collections of unlabelled data.
 
 </details>
-
----
 
 
 <details>
@@ -96,8 +93,6 @@ Research → Data → Learning Models → Generative AI → RAG → Agents → E
 
 </details>
 
----
-
 <details>
 <summary><b>🤝 Let's connect</b></summary>
 
@@ -106,6 +101,8 @@ Research → Data → Learning Models → Generative AI → RAG → Agents → E
 I'm happy to talk about **data-efficient ML, active and semi-supervised learning, LLM/RAG/agent engineering, and industrial AI**, whether for collaboration, research discussion or engineering roles. **Email:** [Awat.Saeed@gmail.com](mailto:Awat.Saeed@gmail.com) 
 
 </details>
+
+---
 
 <div align="center">
 

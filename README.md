@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 About me
+## About me
 
 I hold a **PhD in Machine Learning**, specialising in **data-efficient learning**, in particular the integration of **Active Learning and Semi-Supervised Learning** for automated data labelling and learning from limited labelled data.
 
@@ -29,7 +29,7 @@ As a Senior AI Engineer I take that research mindset into production: turning mo
 
 ---
 
-## 🔬 Research: Learning from Fewer Labels
+## Research: Learning from Fewer Labels
 
 | Paradigm | The question it answers | Selected methods |
 |---|---|---|
@@ -44,21 +44,8 @@ As a Senior AI Engineer I take that research mindset into production: turning mo
 
 ---
 
-## 🧪 Interactive projects
 
-Standalone dashboards you can open and explore in the browser.
-
-| Project | What it shows |
-|---|---|
-| 🔹 **[Self-Supervised Learning on MNIST](https://awatsaeed.github.io/01_self_supervised_learning_mnist.html)** | Learning representations from MNIST digits without labels |
-| 🔹 **[Semi-Supervised Learning Dashboard](https://awatsaeed.github.io/03_ssl_dashboard_approch2.html)** | How unlabelled data changes a classifier's behaviour |
-| 🔹 **[Active Learning Dashboard](https://awatsaeed.github.io/04_active_learning_dashboard.html)** | Query strategies vs. random sampling as the annotation budget grows |
-
-> 🌐 More on my **[portfolio site](https://awatsaeed.github.io)**, including a live label-propagation demo.
-
----
-
-## 🏗️ Engineering focus: end-to-end AI systems
+## Engineering focus: end-to-end AI systems
 
 I'm interested in the full AI engineering lifecycle, not just the model:
 
@@ -77,11 +64,11 @@ Research → Data → Learning Models → Generative AI → RAG → Agents
 | **Observability & Ops** | Tracing, cost and latency monitoring, MLOps / LLMOps / AgentOps, CI/CD with evaluation gates |
 | **Cloud & Enterprise** | AWS, GCP, Azure, containers, IaC, governance, ERP/CRM and legacy integration |
 
-📐 **Reference architecture:** [`ai-engineering-enterprise-platform`](https://github.com/AwatSaeed/ai-engineering-enterprise-platform) is a proposed repository scaffold for a unified AI engineering platform. It is a *reference architecture* to be built out incrementally, not a claim that every module is implemented or production-tested.
+> 🌐 More on my **[portfolio site](https://awatsaeed.github.io)**, including a live label-propagation demo.
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -120,28 +107,11 @@ Research → Data → Learning Models → Generative AI → RAG → Agents
 
 ---
 
-## 🏭 Applied direction: industrial AI
-
-Label-efficient learning is already useful in manufacturing: **defect detection, predictive maintenance, fault diagnosis and process optimisation**. I'm especially interested in *uncertainty-aware active and semi-supervised learning for industrial fault diagnosis*, where labelled failures are rare and expert annotation is costly.
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AwatSaeed&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f1726&title_color=3cc6c8&icon_color=f06292&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AwatSaeed&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f1726&title_color=3cc6c8" alt="Top languages" />
-
-</div>
-
----
-
 ## 🤝 Let's connect
 
 I'm happy to talk about **data-efficient ML, active and semi-supervised learning, LLM/RAG/agent engineering, and industrial AI**, whether for collaboration, research discussion or engineering roles.
 
-📫 **Email:** [Awat.Saeed@gmail.com](mailto:Awat.Saeed@gmail.com) · 💼 **LinkedIn:** [awat-saeed-phd](https://www.linkedin.com/in/awat-saeed-phd-9a25525b/) · 🎓 **Scholar:** [Google Scholar](https://scholar.google.com)
+📫 **Email:** [Awat.Saeed@gmail.com](mailto:Awat.Saeed@gmail.com) 
 
 <div align="center">
 

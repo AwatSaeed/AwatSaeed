@@ -55,7 +55,7 @@ Tech stack
 
 
 <details>
-<summary><b>Why Learning from Fewer Labels?</b></summary>
+<summary><b>Research focus: Learning from Fewer Labels?</b></summary>
 
 <br>
 
